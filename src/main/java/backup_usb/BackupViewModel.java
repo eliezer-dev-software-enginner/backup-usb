@@ -5,7 +5,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import megalodonte.base.UI;
 import megalodonte.base.state.State;
 import megalodonte.components.FilePicker;
-import megalodonte.v2.ListState;
+import megalodonte.ListState;
 
 import java.io.IOException;
 import java.nio.file.Path;

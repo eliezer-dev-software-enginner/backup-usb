@@ -14,7 +14,7 @@ import megalodonte.components.layout_components.Row;
 import megalodonte.props.ColumnProps;
 import megalodonte.props.RowProps;
 import megalodonte.props.TextProps;
-import megalodonte.v2.Show;
+import megalodonte.Show;
 
 public final class HomeScreen implements ScreenComponent {
     private final BackupViewModel model = new BackupViewModel();
